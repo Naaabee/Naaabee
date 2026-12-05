@@ -1,18 +1,3 @@
-<h1 align="center">Hello 👋, I'm Jh</h1>
-<h3 align="center">I sell robots</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=naaabee&label=Profile%20views&color=0e75b6&style=flat" alt="naaabee" /> </p>
-
-- 🔭 I’m currently working on **sales management system**
-
-- 🌱 I’m currently learning **React**
-
-- 👨‍💻 All of my projects are available at [https://spicychickenmcdeluxe.xyz](https://spicychickenmcdeluxe.xyz)
-
-- 💬 Ask me about **front end development**
-
-- 📫 How to reach me **jhlai.my@gmail.com**
-
 - ⚡ Fun fact **I'm dumb**
 
 <h3 align="left">Connect with me:</h3>
